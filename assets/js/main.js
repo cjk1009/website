@@ -7,7 +7,8 @@
   if (header) {
     const onScroll = () => header.classList.toggle("scrolled", window.scrollY > 10);
     window.addEventListener("scroll", onScroll, { passive: true });
-    onScroll();
+    // apply initial state after first paint to avoid a forced synchronous layout
+    requestAnimationFrame(onScroll);
   }
 
   // Mobile nav
