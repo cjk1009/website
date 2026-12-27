@@ -176,3 +176,11 @@
     window.location.href = navContact ? navContact.getAttribute("href") : "contact.html";
   });
 })();
+
+// Visitor tracking beacon (1x1 gif, fire-and-forget, no page slowdown)
+try {
+  var _tk = new Image();
+  _tk.src = "https://track.qingkongenv.com/hit?page=" +
+    encodeURIComponent(location.pathname) +
+    "&ref=" + encodeURIComponent(document.referrer || "direct");
+} catch (e) { /* tracking is best-effort */ }
