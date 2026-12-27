@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://www.szqingkong.com/sitemap.xml
+Sitemap: https://qingkongenv.com/sitemap.xml
