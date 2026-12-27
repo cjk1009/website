@@ -147,10 +147,16 @@
     }
   }
 
-  // Lazy-load below-the-fold images (hero is a CSS background)
+  // Lazy-load only below-the-fold images; above-the-fold images load eagerly with high priority
+  var vh = window.innerHeight || 800;
   document.querySelectorAll("img").forEach(function (img) {
-    img.setAttribute("loading", "lazy");
-    img.setAttribute("decoding", "async");
+    if (img.getBoundingClientRect().top < vh) {
+      img.setAttribute("fetchpriority", "high");
+      img.setAttribute("decoding", "async");
+    } else {
+      img.setAttribute("loading", "lazy");
+      img.setAttribute("decoding", "async");
+    }
   });
 
   function injectJsonLd(obj) {
