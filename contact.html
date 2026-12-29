@@ -383,6 +383,42 @@ display: none; box-shadow: 0 20px 30px rgba(0, 0, 0, .08);
         <p>3F-B, Zhongtian Building, Kunshan Development Zone,<br>Suzhou, Jiangsu, China</p>
       </div>
     </div>
+
+    <div class="section-head" style="margin-top:40px;">
+      <span class="kicker">Inquiry Form</span>
+      <h2>Send Us an Inquiry</h2>
+      <p>Tell us your application and target — our engineers reply within 24 hours.</p>
+    </div>
+    <form class="inquiry-form" action="https://track.qingkongenv.com/contact" method="POST" style="max-width:640px;margin:0 auto;">
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;">
+        <label style="display:block;">Name *
+          <input type="text" name="name" required style="width:100%;margin-top:6px;padding:10px;border:1px solid #ccc;border-radius:6px;">
+        </label>
+        <label style="display:block;">Email *
+          <input type="email" name="email" required style="width:100%;margin-top:6px;padding:10px;border:1px solid #ccc;border-radius:6px;">
+        </label>
+      </div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px;">
+        <label style="display:block;">Country
+          <input type="text" name="country" style="width:100%;margin-top:6px;padding:10px;border:1px solid #ccc;border-radius:6px;">
+        </label>
+        <label style="display:block;">Product of Interest
+          <select name="product" style="width:100%;margin-top:6px;padding:10px;border:1px solid #ccc;border-radius:6px;background:#fff;">
+            <option value="">— Please select —</option>
+            <option>Yellow Smoke Remover (RSN300)</option>
+            <option>Fluoride Removal Agent (QKF)</option>
+            <option>Heavy Metal Capture Agent (RS200)</option>
+            <option>Cyanide Destruction Agent</option>
+            <option>HiRate-Bio Wastewater Equipment</option>
+            <option>Other / Not sure yet</option>
+          </select>
+        </label>
+      </div>
+      <label style="display:block;margin-top:16px;">Message / Notes
+        <textarea name="message" rows="5" style="width:100%;margin-top:6px;padding:10px;border:1px solid #ccc;border-radius:6px;"></textarea>
+      </label>
+      <p style="margin-top:18px;"><button type="submit" class="btn btn-primary">Submit Inquiry</button></p>
+    </form>
   </div>
 </section>
 
