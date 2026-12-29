@@ -395,11 +395,11 @@ display: none; box-shadow: 0 20px 30px rgba(0, 0, 0, .08);
       <h2>Send Us an Inquiry</h2>
       <p>Tell us your application and target — our engineers reply within 24 hours.</p>
     </div>
-    <form class="inquiry-form" action="https://formsubmit.co/jiake.chen@foxmail.com" method="POST" style="max-width:640px;margin:0 auto;">
-      <input type="hidden" name="_next" value="https://qingkongenv.com/thank-you">
-      <input type="hidden" name="_captcha" value="false">
-      <input type="hidden" name="_subject" value="Website inquiry — qingkongenv.com">
-      <input type="hidden" name="_template" value="table">
+    <form class="inquiry-form" action="https://api.web3forms.com/submit" method="POST" style="max-width:640px;margin:0 auto;">
+      <input type="hidden" name="access_key" value="d1dd9111-6300-4a20-bbef-d86c58440f51">
+      <input type="hidden" name="redirect" value="https://qingkongenv.com/thank-you">
+      <input type="hidden" name="subject" value="New inquiry from qingkongenv.com">
+      <input type="checkbox" name="botcheck" style="display:none">
       <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;">
         <label style="display:block;">Name *
           <input type="text" name="name" required style="width:100%;margin-top:6px;padding:10px;border:1px solid #ccc;border-radius:6px;">
